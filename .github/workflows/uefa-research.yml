@@ -1,0 +1,37 @@
+name: UEFA research tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research-tests:
+    name: Validate research pipeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Set up Python 3.12
+        uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: "3.12"
+      - name: Install research requirements
+        run: python -m pip install -r research/requirements.txt
+      - name: Extract study inputs from the checked-in bundle
+        run: python research/extract_inputs.py
+      - name: Run data, scoring, and leakage tests
+        run: python -m unittest discover -s research -v
+      - name: Smoke-test report regeneration
+        run: python research/run_study.py --output "$RUNNER_TEMP/uefa-research"
