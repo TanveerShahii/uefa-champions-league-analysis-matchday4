@@ -17,6 +17,8 @@ Try **PSG → Final → Vitinha**. The [official passing report](https://www.uef
 
 ## Rebuild
 
+Browse the [Python pipeline](season-2025-26/build.py), [SQLite analysis](season-2025-26/analysis.sql), and [detailed methods](season-2025-26/README.md) directly in the repository.
+
 Extract the bundle, then run `python3 build.py`. It rebuilds the offline dashboard from the bundled CSVs with only the Python standard library. The bundle includes the SQLite queries, data coverage rules, and the optional official report ingestion tools. The score is descriptive of on-ball involvement, not a claim about all-around performance or a prediction.
 
 Sources: [UEFA season results](https://www.uefa.com/uefachampionsleague/news/029c-1e9a2f63fe2d-ebf9ad643892-1000--champions-league-all-the-fixtures-and-results/), UEFA player and passing reports, and ESPN team-match stats. The ESPN and UEFA player snapshots are credited to [Yan Zhuang's open repository](https://github.com/yanz026/champions-league-2025-26-eda/tree/8df2ed874c04532de3b78ab215aec86d9f0d498a), with its MIT notice included in the bundle. This is an independent portfolio project.
