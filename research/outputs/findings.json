@@ -1,0 +1,121 @@
+{
+  "league_matches": 144,
+  "evaluation_matches": 90,
+  "metrics": {
+    "Base rate": {
+      "matches": 90,
+      "log_loss": 1.0320170839655671,
+      "brier": 0.6269899927987564,
+      "accuracy": 0.4666666666666667
+    },
+    "Score Poisson": {
+      "matches": 90,
+      "log_loss": 1.0025956538747716,
+      "brier": 0.5945730930075065,
+      "accuracy": 0.5222222222222223
+    },
+    "Score + shot form": {
+      "matches": 90,
+      "log_loss": 1.0078643283288713,
+      "brier": 0.58993166759972,
+      "accuracy": 0.5666666666666667
+    }
+  },
+  "comparisons": {
+    "Score Poisson minus Base rate": {
+      "delta": -0.029421430090795758,
+      "round_bootstrap_95": [
+        -0.09712697632935549,
+        0.04070219149958431
+      ],
+      "round_deltas": {
+        "4": -0.06292181937738414,
+        "5": 0.07203660140293036,
+        "6": 0.05513459865517161,
+        "7": -0.06773344536604115,
+        "8": -0.14362308576865548
+      }
+    },
+    "Score + shot form minus Score Poisson": {
+      "delta": 0.005268674454099706,
+      "round_bootstrap_95": [
+        -0.030018137207255758,
+        0.04853708433535428
+      ],
+      "round_deltas": {
+        "4": -0.04954775513352447,
+        "5": 0.08270644425643198,
+        "6": -6.60148758209112e-05,
+        "7": -0.001381405759884457,
+        "8": -0.0053678962167036095
+      }
+    },
+    "Score + shot form minus Base rate": {
+      "delta": -0.024152755636696062,
+      "round_bootstrap_95": [
+        -0.11840719282369219,
+        0.08136562924930581
+      ],
+      "round_deltas": {
+        "4": -0.11246957451090861,
+        "5": 0.1547430456593623,
+        "6": 0.055068583779350706,
+        "7": -0.06911485112592561,
+        "8": -0.1489909819853591
+      }
+    }
+  },
+  "descriptive": {
+    "possessionPct": {
+      "more": 72,
+      "equal": 1,
+      "less": 46,
+      "decisive_matches": 119
+    },
+    "totalShots": {
+      "more": 82,
+      "equal": 3,
+      "less": 34,
+      "decisive_matches": 119
+    },
+    "shotsOnTarget": {
+      "more": 87,
+      "equal": 8,
+      "less": 24,
+      "decisive_matches": 119
+    },
+    "paired_tests": {
+      "both_led": 61,
+      "neither_led": 21,
+      "shots_on_target_only": 26,
+      "possession_only": 11,
+      "lead_rate_difference": 0.12605042016806722,
+      "mcnemar_exact_two_sided_p": 0.020073851919732988,
+      "matchday_sign_flip_two_sided_p": 0.03125,
+      "matchday_bootstrap_95": [
+        0.058333333333333334,
+        0.2
+      ],
+      "round_differences": {
+        "1": 0.2857142857142857,
+        "2": 0.0,
+        "3": 0.06666666666666667,
+        "4": 0.07692307692307693,
+        "5": 0.1875,
+        "6": 0.26666666666666666,
+        "7": 0.0,
+        "8": 0.125
+      }
+    },
+    "receiver_concentration": {
+      "matches": 143,
+      "spearman_with_possession_gap": 0.30691902119278436,
+      "median_effective_receivers": 11.18985839914012
+    }
+  },
+  "test_class_counts": {
+    "Home win": 42,
+    "Away win": 34,
+    "Draw": 14
+  }
+}

@@ -2,6 +2,15 @@
 
 An interactive football analytics project covering the completed Champions League season. **Python** ingests and validates the data; **SQLite** reconstructs standings and calculates a role-relative on-ball involvement index. The browser renders the pitch, player details and interactive charts.
 
+## New: Python + SQL modeling study
+
+**[Read the findings and tests](research/README.md)** · [Jupyter walkthrough](research/walkthrough.ipynb) · [Forecast ledger](research/outputs/forecast_ledger.csv)
+
+On 90 walk-forward forecasts, adding lagged shot form improved top-pick accuracy from **52.2% to 56.7%**, but slightly worsened log loss. A separate same-match hypothesis test found that winners led in shots on target **73.1%** of the time versus **60.5%** for possession. The report explains what these results can and cannot establish.
+
+![Out-of-sample forecasting performance and winner match-stat counts](research/outputs/model_and_match_stats.svg)
+
+
 ![Passing network for the 2025/26 Champions League final: Vitinha completes 146 of 151 passes](european-nights-passing-preview.svg)
 
 **[Download the interactive dashboard](https://github.com/TanveerShahii/uefa-champions-league-analysis-matchday4/raw/refs/heads/main/european-nights-2025-26.html)** and open it in a browser. **[Download the reproducible project bundle](https://github.com/TanveerShahii/uefa-champions-league-analysis-matchday4/raw/refs/heads/main/european-nights-2025-26.zip)** for Python, SQL, normalized match data, and the full methods and source notes. The HTML works offline and needs no account or installation.
